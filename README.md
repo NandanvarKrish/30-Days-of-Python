@@ -55,7 +55,6 @@ Follow the complete series through short Hindi video lessons.
 
 - [Official Python Website](https://www.python.org/)
 - [Python Documentation](https://docs.python.org/3/)
-- [30 Days of Python — Original Repository](https://github.com/Asabeneh/30-Days-Of-Python)
 
 ## 🤝 Contributions
 
